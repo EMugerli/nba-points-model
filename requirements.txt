@@ -1,0 +1,7 @@
+pandas
+numpy
+scikit-learn
+nba_api
+tqdm
+scipy
+joblib
